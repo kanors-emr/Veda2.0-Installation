@@ -313,9 +313,12 @@ Previous major versions are available for users who need them:
    * - Version
      - Release Type
      - Download
-   * - **v4.3.3.0**
-     - Latest stable (28 Apr 2026)
-     - `v4.3.3.0 <https://github.com/kanors-emr/Veda2.0-Installation/releases/latest>`_
+   * - **v5.0.0.0**
+     - Latest stable (30 Sep 2026)
+     - `v5.0.0.0 <https://github.com/kanors-emr/Veda2.0-Installation/releases/tag/v5.0.0.0>`_
+   * - **v4.5.0.0**
+     - Final v4.x release (22 Sep 2026)
+     - `v4.5.0.0 <https://github.com/kanors-emr/Veda2.0-Installation/releases/tag/v4.5.0.0>`_
    * - **v3.2.2.0**
      - Final v3.x release (17 Nov 2024)
      - `v3.2.2.0 <https://github.com/kanors-emr/Veda2.0-Installation/releases/tag/v3.2.2.0>`_
